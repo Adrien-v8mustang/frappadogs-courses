@@ -3,35 +3,79 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Frappa'Dogs — Courses & Inscriptions</title>
-  <meta name="theme-color" content="#1e293b" />
+  <title>Frappa'Dogs 276 — Courses & Inscriptions</title>
+  <meta name="theme-color" content="#0a132c" />
+  <!-- Icône pour l'onglet navigateur et l'écran d'accueil smartphone -->
+  <link rel="icon" type="image/png" href="logo.png" />
+  <link rel="apple-touch-icon" href="logo.png" />
   <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Palette sur mesure Frappa'Dogs 276 */
+    .bg-club-navy {
+      background: linear-gradient(180deg, #0a132c 0%, #111f45 100%);
+    }
+    .text-club-gold {
+      background: linear-gradient(135deg, #ffd000 0%, #ff8800 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .bg-club-gold {
+      background: linear-gradient(135deg, #ffc400 0%, #ff7b00 100%);
+    }
+    .tricolor-bar {
+      height: 3px;
+      background: linear-gradient(
+        90deg,
+        #1e40af 0%, #1e40af 33.3%,
+        #ffffff 33.3%, #ffffff 66.6%,
+        #dc2626 66.6%, #dc2626 100%
+      );
+    }
+  </style>
 </head>
-<body class="bg-slate-100 text-slate-800 font-sans min-h-screen pb-12">
+<body class="bg-[#eef1f6] text-slate-800 font-sans min-h-screen pb-12">
 
-  <!-- En-tête -->
-  <header class="bg-slate-900 text-white sticky top-0 z-20 shadow-md">
-    <div class="max-w-2xl mx-auto px-4 py-4 flex items-center justify-between">
-      <div>
-        <h1 class="text-xl font-extrabold tracking-tight flex items-center gap-2">
-          <span>🐾</span> Frappa'Dogs Tracker
-        </h1>
-        <p id="last-update" class="text-xs text-slate-400 mt-0.5">Chargement des données...</p>
+  <!-- En-tête aux couleurs du logo -->
+  <header class="bg-club-navy text-white sticky top-0 z-20 shadow-lg">
+    <div class="max-w-2xl mx-auto px-4 py-3.5 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-3 min-w-0">
+        <!-- Logo du club -->
+        <img
+          src="logo.png"
+          alt="Logo Frappa'Dogs 276"
+          onerror="this.style.display='none'; document.getElementById('fallback-paw').style.display='flex';"
+          class="w-13 h-13 w-12 h-12 rounded-full object-cover bg-[#0a132c] border-2 border-[#ff9900] shrink-0 shadow-md"
+        />
+        <!-- Emblème de secours si logo.png est absent -->
+        <div id="fallback-paw" class="hidden w-12 h-12 rounded-full bg-club-gold text-[#0a132c] items-center justify-center text-2xl shrink-0">
+          🐾
+        </div>
+
+        <div class="min-w-0">
+          <h1 class="text-lg sm:text-xl font-black tracking-wide uppercase text-club-gold truncate">
+            Frappa'Dogs 276
+          </h1>
+          <p id="last-update" class="text-xs text-blue-200/75 mt-0.5 truncate">Chargement des données...</p>
+        </div>
       </div>
-      <div id="stats-badge" class="bg-amber-500 text-slate-950 font-bold text-xs px-3 py-1.5 rounded-full">
+
+      <div id="stats-badge" class="bg-club-gold text-[#0a132c] font-extrabold text-xs px-3 py-1.5 rounded-full shrink-0 shadow-sm">
         -- courses
       </div>
     </div>
 
     <!-- Barre de filtres -->
-    <div class="max-w-2xl mx-auto px-4 pb-3 flex gap-2">
-      <select id="filter-month" class="w-1/2 bg-slate-800 text-white text-sm rounded-lg px-3 py-2 border border-slate-700 focus:outline-none">
+    <div class="max-w-2xl mx-auto px-4 pb-3.5 flex gap-2">
+      <select id="filter-month" class="w-1/2 bg-[#162652] text-white text-sm rounded-lg px-3 py-2 border border-blue-800/70 focus:outline-none focus:border-[#ff9900]">
         <option value="ALL">📅 Tous les mois</option>
       </select>
-      <select id="filter-member" class="w-1/2 bg-slate-800 text-white text-sm rounded-lg px-3 py-2 border border-slate-700 focus:outline-none">
+      <select id="filter-member" class="w-1/2 bg-[#162652] text-white text-sm rounded-lg px-3 py-2 border border-blue-800/70 focus:outline-none focus:border-[#ff9900]">
         <option value="ALL">🏃 Tous les membres</option>
       </select>
     </div>
+
+    <!-- Fin liseré tricolore rappelant le "276" du logo -->
+    <div class="tricolor-bar w-full"></div>
   </header>
 
   <!-- Contenu principal -->
@@ -67,7 +111,7 @@
       } catch (err) {
         document.getElementById("courses-container").innerHTML = `
           <div class="bg-red-50 border border-red-200 text-red-700 p-4 rounded-xl text-sm">
-            Impossible de charger <code>data.json</code>. Lance d'abord le script Python ou vérifie le serveur local.
+            Impossible de charger <code>data.json</code>. Lance d'abord le workflow GitHub Actions ou le script Python.
           </div>`;
       }
     }
@@ -80,7 +124,7 @@
       const members = new Set();
 
       courses.forEach(c => {
-        if (c.date_debut) months.add(c.date_debut.slice(0, 7)); // YYYY-MM
+        if (c.date_debut) months.add(c.date_debut.slice(0, 7));
         c.inscrits.forEach(i => members.add(`${i.prenom} ${i.nom}`));
       });
 
@@ -125,18 +169,18 @@
       }
 
       container.innerHTML = filtered.map(course => `
-        <article class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
-          <div class="p-4 border-b border-slate-100 flex justify-between items-start gap-3">
+        <article class="bg-white rounded-2xl shadow-sm border border-slate-200/90 overflow-hidden">
+          <div class="p-4 border-b border-slate-100 flex justify-between items-start gap-3 bg-gradient-to-r from-white to-orange-50/40">
             <div>
-              <div class="flex items-center gap-2 text-xs font-semibold text-amber-600 uppercase tracking-wide">
+              <div class="flex items-center flex-wrap gap-2 text-xs font-bold text-[#e66a00] uppercase tracking-wide">
                 <span>📅 ${formatDateFr(course.date_debut)}</span>
-                ${course.departement ? `<span>· Dép. ${course.departement}</span>` : ""}
-                ${course.chien_dor ? `<span class="bg-amber-100 text-amber-800 px-1.5 py-0.5 rounded">🏆 Chien d'Or</span>` : ""}
+                ${course.departement ? `<span class="text-[#111f45]">· Dép. ${course.departement}</span>` : ""}
+                ${course.chien_dor ? `<span class="bg-amber-100 text-amber-900 px-1.5 py-0.5 rounded border border-amber-300/60">🏆 Chien d'Or</span>` : ""}
               </div>
-              <h2 class="text-lg font-bold text-slate-900 mt-1">${course.nom}</h2>
+              <h2 class="text-lg font-extrabold text-[#0a132c] mt-1">${course.nom}</h2>
               <p class="text-xs text-slate-500">Org : ${course.organisateur || "FFSLC"}</p>
             </div>
-            <a href="${course.url_ffslc}" target="_blank" class="shrink-0 bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold px-3 py-2 rounded-lg transition">
+            <a href="${course.url_ffslc}" target="_blank" class="shrink-0 bg-[#0a132c] hover:bg-[#162652] text-[#ffc400] text-xs font-bold px-3 py-2 rounded-lg transition shadow-sm">
               FFSLC ↗
             </a>
           </div>
@@ -149,17 +193,17 @@
               return `
                 <div class="px-4 py-3 flex items-center justify-between gap-2">
                   <div>
-                    <div class="font-semibold text-sm text-slate-900">
-                      ${p.prenom} ${p.nom} <span class="text-slate-400 font-normal">&</span> <span class="text-amber-700">${dogText}</span>
+                    <div class="font-bold text-sm text-[#0a132c]">
+                      ${p.prenom} ${p.nom} <span class="text-slate-400 font-normal">&</span> <span class="text-[#d96200] font-extrabold">${dogText}</span>
                     </div>
                     <div class="text-xs text-slate-500 mt-0.5">
-                      ${p.epreuve}${distText} · Cat. ${p.categorie || "-"}
+                      ${p.epreuve}${distText} · Cat. <span class="font-semibold text-slate-700">${p.categorie || "-"}</span>
                     </div>
                   </div>
                   <div class="text-right shrink-0">
                     ${dossierOk
-                      ? `<span class="inline-block bg-emerald-100 text-emerald-800 text-[11px] font-semibold px-2 py-0.5 rounded-full">✅ Validé</span>`
-                      : `<span class="inline-block bg-orange-100 text-orange-800 text-[11px] font-semibold px-2 py-0.5 rounded-full" title="Paiement ou vaccins en attente">⚠️ Dossier incomplet</span>`
+                      ? `<span class="inline-block bg-emerald-100 text-emerald-800 text-[11px] font-bold px-2.5 py-0.5 rounded-full">✅ Validé</span>`
+                      : `<span class="inline-block bg-orange-100 text-orange-800 text-[11px] font-bold px-2.5 py-0.5 rounded-full" title="Paiement ou vaccins en attente">⚠️ Incomplet</span>`
                     }
                   </div>
                 </div>
