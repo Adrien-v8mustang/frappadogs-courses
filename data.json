@@ -1,9 +1,408 @@
 {
-  "maj": "04/12/2026 à 23:20",
+  "maj": "04/12/2026 à 23:35",
   "club": "Frappa'Dogs 276",
-  "total_courses": 1,
-  "total_inscriptions": 1,
+  "total_courses": 6,
+  "total_inscriptions": 30,
   "courses": [
+    {
+      "id": 1122,
+      "nom": "Championnat Régional 5 des Terres de St Hilaire 2026",
+      "date_debut": "2026-12-13",
+      "date_fin": "2026-12-13",
+      "departement": "83",
+      "organisateur": "dogs and furious provence",
+      "chien_dor": true,
+      "url_ffslc": "https://courses.ffslc.fr/event-fiche/1122",
+      "nb_inscrits": 1,
+      "inscrits": [
+        {
+          "epreuve": "Canicross",
+          "discipline": "Canicross",
+          "distance_km": 5.5,
+          "prenom": "Chloe",
+          "nom": "BESSE",
+          "categorie": "CFS",
+          "club": "Frappa'dogs 276",
+          "chiens": [
+            {
+              "nom": "Usko",
+              "race": "Berger Hollandais "
+            }
+          ],
+          "paiement_ok": true,
+          "licence_ok": true,
+          "vaccins_ok": true
+        }
+      ]
+    },
+    {
+      "id": 1148,
+      "nom": "Canicross de Cergy - L'île aux trésors",
+      "date_debut": "2027-01-10",
+      "date_fin": "2027-01-10",
+      "departement": "95",
+      "organisateur": "Les CaniPirates",
+      "chien_dor": true,
+      "url_ffslc": "https://courses.ffslc.fr/event-fiche/1148",
+      "nb_inscrits": 14,
+      "inscrits": [
+        {
+          "epreuve": "Canicross Court",
+          "discipline": "Canicross court",
+          "distance_km": 3.5,
+          "prenom": "nicolas",
+          "nom": "SUEUR",
+          "categorie": "CHV1",
+          "club": "Frappa'dogs 276",
+          "chiens": [
+            {
+              "nom": "SHADOW",
+              "race": "KELPLIE AUSTRALIEN"
+            }
+          ],
+          "paiement_ok": true,
+          "licence_ok": true,
+          "vaccins_ok": true
+        },
+        {
+          "epreuve": "Canicross Court",
+          "discipline": "Canicross court",
+          "distance_km": 3.5,
+          "prenom": "Cassandra",
+          "nom": "LECLERC",
+          "categorie": "CFS",
+          "club": "Frappa'dogs 276",
+          "chiens": [
+            {
+              "nom": "Tauriel",
+              "race": "Borsky"
+            }
+          ],
+          "paiement_ok": true,
+          "licence_ok": true,
+          "vaccins_ok": true
+        },
+        {
+          "epreuve": "Canicross Court",
+          "discipline": "Canicross court",
+          "distance_km": 3.5,
+          "prenom": "Neil",
+          "nom": "KALEFF",
+          "categorie": "CHS",
+          "club": "Frappa'dogs 276",
+          "chiens": [
+            {
+              "nom": "Balta ",
+              "race": "husky"
+            }
+          ],
+          "paiement_ok": true,
+          "licence_ok": true,
+          "vaccins_ok": true
+        },
+        {
+          "epreuve": "Canicross Long",
+          "discipline": "Canicross long",
+          "distance_km": 5.5,
+          "prenom": "Francki",
+          "nom": "PÉRUS",
+          "categorie": "CHV2",
+          "club": "Frappa'dogs 276",
+          "chiens": [
+            {
+              "nom": "Taho",
+              "race": "Berger Australien"
+            }
+          ],
+          "paiement_ok": true,
+          "licence_ok": true,
+          "vaccins_ok": true
+        },
+        {
+          "epreuve": "Canicross Long",
+          "discipline": "Canicross long",
+          "distance_km": 5.5,
+          "prenom": "Hugo",
+          "nom": "PERUS",
+          "categorie": "CHS",
+          "club": "Frappa'dogs 276",
+          "chiens": [
+            {
+              "nom": "Vaïka",
+              "race": "Husky "
+            }
+          ],
+          "paiement_ok": true,
+          "licence_ok": true,
+          "vaccins_ok": true
+        },
+        {
+          "epreuve": "Canicross Long",
+          "discipline": "Canicross long",
+          "distance_km": 5.5,
+          "prenom": "EMILIE",
+          "nom": "EUDE",
+          "categorie": "CFV1",
+          "club": "Frappa'dogs 276",
+          "chiens": [
+            {
+              "nom": "RUBY",
+              "race": "EPAGNEUL BRETON"
+            }
+          ],
+          "paiement_ok": true,
+          "licence_ok": true,
+          "vaccins_ok": true
+        },
+        {
+          "epreuve": "Canicross Long",
+          "discipline": "Canicross long",
+          "distance_km": 5.5,
+          "prenom": "Adrien",
+          "nom": "BOUVET",
+          "categorie": "CHV1",
+          "club": "Frappa'dogs 276",
+          "chiens": [
+            {
+              "nom": "V8-Mustang de la Noé d'Orient",
+              "race": "Beauceron"
+            }
+          ],
+          "paiement_ok": true,
+          "licence_ok": true,
+          "vaccins_ok": true
+        },
+        {
+          "epreuve": "Canicross Long",
+          "discipline": "Canicross long",
+          "distance_km": 5.5,
+          "prenom": "Alexandre",
+          "nom": "SEITÉ",
+          "categorie": "CHS",
+          "club": "Frappa'dogs 276",
+          "chiens": [
+            {
+              "nom": "Django ",
+              "race": "Berger créole "
+            }
+          ],
+          "paiement_ok": true,
+          "licence_ok": true,
+          "vaccins_ok": true
+        },
+        {
+          "epreuve": "Canicross Long",
+          "discipline": "Canicross long",
+          "distance_km": 5.5,
+          "prenom": "Hélène",
+          "nom": "LESUEUR",
+          "categorie": "CFS",
+          "club": "Frappa'dogs 276",
+          "chiens": [
+            {
+              "nom": "Koda",
+              "race": "Berger Hollandais"
+            }
+          ],
+          "paiement_ok": false,
+          "licence_ok": true,
+          "vaccins_ok": true
+        },
+        {
+          "epreuve": "Canicross Long",
+          "discipline": "Canicross long",
+          "distance_km": 5.5,
+          "prenom": "flavien",
+          "nom": "BERTHON",
+          "categorie": "CHV1",
+          "club": "Frappa'dogs 276",
+          "chiens": [
+            {
+              "nom": "Prince",
+              "race": "Husky sibérien"
+            }
+          ],
+          "paiement_ok": true,
+          "licence_ok": true,
+          "vaccins_ok": true
+        },
+        {
+          "epreuve": "Canicross Minime",
+          "discipline": "Canicross Minime",
+          "distance_km": 2.3,
+          "prenom": "Maxence",
+          "nom": "BERTHON",
+          "categorie": "CHM",
+          "club": "Frappa'dogs 276",
+          "chiens": [
+            {
+              "nom": "Togo",
+              "race": "Beagle"
+            }
+          ],
+          "paiement_ok": true,
+          "licence_ok": true,
+          "vaccins_ok": true
+        },
+        {
+          "epreuve": "CaniMarche",
+          "discipline": "Canirando",
+          "distance_km": 5.5,
+          "prenom": "Cassandra",
+          "nom": "LECLERC",
+          "categorie": "CRFS",
+          "club": "Frappa'dogs 276",
+          "chiens": [
+            {
+              "nom": "Dobby (anciennement Coquin)",
+              "race": "Croisé "
+            }
+          ],
+          "paiement_ok": true,
+          "licence_ok": true,
+          "vaccins_ok": true
+        },
+        {
+          "epreuve": "CaniVTT",
+          "discipline": "CaniVTT",
+          "distance_km": 5.5,
+          "prenom": "Justine",
+          "nom": "POINTIER",
+          "categorie": "VFS",
+          "club": "Frappa'dogs 276",
+          "chiens": [
+            {
+              "nom": "Luna",
+              "race": "X Berger belge malinois"
+            }
+          ],
+          "paiement_ok": true,
+          "licence_ok": true,
+          "vaccins_ok": true
+        },
+        {
+          "epreuve": "CaniVTT",
+          "discipline": "CaniVTT",
+          "distance_km": 5.5,
+          "prenom": "Cassandra",
+          "nom": "LECLERC",
+          "categorie": "VFS",
+          "club": "Frappa'dogs 276",
+          "chiens": [
+            {
+              "nom": "Uno",
+              "race": "Border collie"
+            }
+          ],
+          "paiement_ok": true,
+          "licence_ok": true,
+          "vaccins_ok": true
+        }
+      ]
+    },
+    {
+      "id": 1286,
+      "nom": "DOGGY TRAIL",
+      "date_debut": "2027-01-16",
+      "date_fin": "2027-01-16",
+      "departement": "80",
+      "organisateur": "Doggy Run and Bike 80",
+      "chien_dor": true,
+      "url_ffslc": "https://courses.ffslc.fr/event-fiche/1286",
+      "nb_inscrits": 5,
+      "inscrits": [
+        {
+          "epreuve": "Canitrail 12KM",
+          "discipline": "Canitrail",
+          "distance_km": 12.0,
+          "prenom": "Allison",
+          "nom": "DIGUÉ",
+          "categorie": "CTFS",
+          "club": "Frappa'dogs 276",
+          "chiens": [
+            {
+              "nom": "Nigan",
+              "race": "catahoula leopard dog"
+            }
+          ],
+          "paiement_ok": true,
+          "licence_ok": true,
+          "vaccins_ok": true
+        },
+        {
+          "epreuve": "Canitrail 12KM",
+          "discipline": "Canitrail",
+          "distance_km": 12.0,
+          "prenom": "Hervé",
+          "nom": "DIGUE",
+          "categorie": "CTHS",
+          "club": "Frappa'dogs 276",
+          "chiens": [
+            {
+              "nom": "Oneïda",
+              "race": "Catahoula leopard dog"
+            }
+          ],
+          "paiement_ok": true,
+          "licence_ok": true,
+          "vaccins_ok": true
+        },
+        {
+          "epreuve": "Canitrail 12KM",
+          "discipline": "Canitrail",
+          "distance_km": 12.0,
+          "prenom": "Adrien",
+          "nom": "BOUVET",
+          "categorie": "CTHV1",
+          "club": "Frappa'dogs 276",
+          "chiens": [
+            {
+              "nom": "V8-Mustang de la Noé d'Orient",
+              "race": "Beauceron"
+            }
+          ],
+          "paiement_ok": true,
+          "licence_ok": true,
+          "vaccins_ok": true
+        },
+        {
+          "epreuve": "Canitrail 12KM",
+          "discipline": "Canitrail",
+          "distance_km": 12.0,
+          "prenom": "EMILIE",
+          "nom": "EUDE",
+          "categorie": "CTFV1",
+          "club": "Frappa'dogs 276",
+          "chiens": [
+            {
+              "nom": "RUBY",
+              "race": "EPAGNEUL BRETON"
+            }
+          ],
+          "paiement_ok": true,
+          "licence_ok": true,
+          "vaccins_ok": true
+        },
+        {
+          "epreuve": "Canitrail 12KM",
+          "discipline": "Canitrail",
+          "distance_km": 12.0,
+          "prenom": "Cassandra",
+          "nom": "LECLERC",
+          "categorie": "CTFS",
+          "club": "Frappa'dogs 276",
+          "chiens": [
+            {
+              "nom": "Tauriel",
+              "race": "Borsky"
+            }
+          ],
+          "paiement_ok": true,
+          "licence_ok": true,
+          "vaccins_ok": true
+        }
+      ]
+    },
     {
       "id": 1319,
       "nom": "défi du pays gapençais 2027",
@@ -32,6 +431,194 @@
           "paiement_ok": true,
           "licence_ok": true,
           "vaccins_ok": true
+        }
+      ]
+    },
+    {
+      "id": 1229,
+      "nom": "L'échappée Verte - Canitrail en terre sauvage",
+      "date_debut": "2027-05-01",
+      "date_fin": "2027-05-02",
+      "departement": "42",
+      "organisateur": "Loire Nord Canisports",
+      "chien_dor": true,
+      "url_ffslc": "https://courses.ffslc.fr/event-fiche/1229",
+      "nb_inscrits": 1,
+      "inscrits": [
+        {
+          "epreuve": "Trophée l’échappée",
+          "discipline": "Canitrail",
+          "distance_km": 29.0,
+          "prenom": "nicolas",
+          "nom": "SUEUR",
+          "categorie": "CTHV1",
+          "club": "Frappa'dogs 276",
+          "chiens": [
+            {
+              "nom": "SHADOW",
+              "race": "KELPLIE AUSTRALIEN"
+            }
+          ],
+          "paiement_ok": true,
+          "licence_ok": true,
+          "vaccins_ok": false
+        }
+      ]
+    },
+    {
+      "id": 1303,
+      "nom": "8ème Canitrail des Gendarmes et les Voleurs de Temps",
+      "date_debut": "2027-05-15",
+      "date_fin": "2027-05-16",
+      "departement": "87",
+      "organisateur": "Canipat'87",
+      "chien_dor": true,
+      "url_ffslc": "https://courses.ffslc.fr/event-fiche/1303",
+      "nb_inscrits": 8,
+      "inscrits": [
+        {
+          "epreuve": "Canitrail des GVT 11km",
+          "discipline": "Canitrail",
+          "distance_km": 11.0,
+          "prenom": "Hervé",
+          "nom": "DIGUE",
+          "categorie": "CTHS",
+          "club": "Frappa'dogs 276",
+          "chiens": [
+            {
+              "nom": "Oneïda",
+              "race": "Catahoula leopard dog"
+            }
+          ],
+          "paiement_ok": true,
+          "licence_ok": true,
+          "vaccins_ok": true
+        },
+        {
+          "epreuve": "Canitrail des GVT 11km",
+          "discipline": "Canitrail",
+          "distance_km": 11.0,
+          "prenom": "Allison",
+          "nom": "DIGUÉ",
+          "categorie": "CTFS",
+          "club": "Frappa'dogs 276",
+          "chiens": [
+            {
+              "nom": "Nigan",
+              "race": "catahoula leopard dog"
+            }
+          ],
+          "paiement_ok": true,
+          "licence_ok": true,
+          "vaccins_ok": true
+        },
+        {
+          "epreuve": "Canitrail des GVT 11km",
+          "discipline": "Canitrail",
+          "distance_km": 11.0,
+          "prenom": "Hélène",
+          "nom": "LESUEUR",
+          "categorie": "CTFS",
+          "club": "Frappa'dogs 276",
+          "chiens": [
+            {
+              "nom": "Koda",
+              "race": "Berger Hollandais"
+            }
+          ],
+          "paiement_ok": true,
+          "licence_ok": true,
+          "vaccins_ok": false
+        },
+        {
+          "epreuve": "Canitrail des GVT 11km",
+          "discipline": "Canitrail",
+          "distance_km": 11.0,
+          "prenom": "EMILIE",
+          "nom": "EUDE",
+          "categorie": "CTFV1",
+          "club": "Frappa'dogs 276",
+          "chiens": [
+            {
+              "nom": "RUBY",
+              "race": "EPAGNEUL BRETON"
+            }
+          ],
+          "paiement_ok": true,
+          "licence_ok": true,
+          "vaccins_ok": false
+        },
+        {
+          "epreuve": "Canitrail des GVT 11km",
+          "discipline": "Canitrail",
+          "distance_km": 11.0,
+          "prenom": "Adrien",
+          "nom": "BOUVET",
+          "categorie": "CTHV1",
+          "club": "Frappa'dogs 276",
+          "chiens": [
+            {
+              "nom": "V8-Mustang de la Noé d'Orient",
+              "race": "Beauceron"
+            }
+          ],
+          "paiement_ok": true,
+          "licence_ok": true,
+          "vaccins_ok": true
+        },
+        {
+          "epreuve": "Canitrail des GVT 11km",
+          "discipline": "Canitrail",
+          "distance_km": 11.0,
+          "prenom": "Cassandra",
+          "nom": "LECLERC",
+          "categorie": "CTFS",
+          "club": "Frappa'dogs 276",
+          "chiens": [
+            {
+              "nom": "Tauriel",
+              "race": "Borsky"
+            }
+          ],
+          "paiement_ok": true,
+          "licence_ok": true,
+          "vaccins_ok": false
+        },
+        {
+          "epreuve": "Canimarche des GVT",
+          "discipline": "Canirando",
+          "distance_km": 15.0,
+          "prenom": "Cassandra",
+          "nom": "LECLERC",
+          "categorie": "CRFS",
+          "club": "Frappa'dogs 276",
+          "chiens": [
+            {
+              "nom": "Uno",
+              "race": "Border collie"
+            }
+          ],
+          "paiement_ok": true,
+          "licence_ok": true,
+          "vaccins_ok": false
+        },
+        {
+          "epreuve": "Canimarche des GVT",
+          "discipline": "Canirando",
+          "distance_km": 15.0,
+          "prenom": "EMILIE",
+          "nom": "EUDE",
+          "categorie": "CRFV",
+          "club": "Frappa'dogs 276",
+          "chiens": [
+            {
+              "nom": "Zarak ",
+              "race": "Braque Allemand "
+            }
+          ],
+          "paiement_ok": true,
+          "licence_ok": true,
+          "vaccins_ok": false
         }
       ]
     }
