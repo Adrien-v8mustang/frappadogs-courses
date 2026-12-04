@@ -37,29 +37,31 @@
 
   <!-- En-tête aux couleurs du logo -->
   <header class="bg-club-navy text-white sticky top-0 z-20 shadow-lg">
-    <div class="max-w-2xl mx-auto px-4 py-3.5 flex items-center justify-between gap-3">
-      <div class="flex items-center gap-3 min-w-0">
+    <div class="max-w-2xl mx-auto px-4 py-3.5 flex items-center justify-between gap-2.5">
+      <div class="flex items-center gap-2.5 min-w-0">
         <!-- Logo du club -->
         <img
           src="logo.png"
           alt="Logo Frappa'Dogs 276"
           onerror="this.style.display='none'; document.getElementById('fallback-paw').style.display='flex';"
-          class="w-13 h-13 w-12 h-12 rounded-full object-cover bg-[#0a132c] border-2 border-[#ff9900] shrink-0 shadow-md"
+          class="w-11 h-11 sm:w-12 sm:h-12 rounded-full object-cover bg-[#0a132c] border-2 border-[#ff9900] shrink-0 shadow-md"
         />
         <!-- Emblème de secours si logo.png est absent -->
-        <div id="fallback-paw" class="hidden w-12 h-12 rounded-full bg-club-gold text-[#0a132c] items-center justify-center text-2xl shrink-0">
+        <div id="fallback-paw" class="hidden w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-club-gold text-[#0a132c] items-center justify-center text-xl shrink-0">
           🐾
         </div>
 
-        <div class="min-w-0">
-          <h1 class="text-lg sm:text-xl font-black tracking-wide uppercase text-club-gold truncate">
+        <div>
+          <h1 class="text-base sm:text-xl font-black tracking-tight uppercase text-club-gold leading-tight">
             Frappa'Dogs 276
           </h1>
-          <p id="last-update" class="text-xs text-blue-200/75 mt-0.5 truncate">Chargement des données...</p>
+          <p id="last-update" class="text-[11px] sm:text-xs text-blue-200/80 mt-0.5 leading-snug">
+            Chargement...
+          </p>
         </div>
       </div>
 
-      <div id="stats-badge" class="bg-club-gold text-[#0a132c] font-extrabold text-xs px-3 py-1.5 rounded-full shrink-0 shadow-sm">
+      <div id="stats-badge" class="bg-club-gold text-[#0a132c] font-extrabold text-[11px] sm:text-xs px-2.5 py-1.5 rounded-xl shrink-0 shadow-sm text-center leading-tight">
         -- courses
       </div>
     </div>

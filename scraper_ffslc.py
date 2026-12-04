@@ -2,6 +2,7 @@ import json
 import time
 import requests
 from datetime import datetime, timedelta
+from zoneinfo import ZoneInfo
 
 # --- CONFIGURATION ---
 BASE_API = "https://servercourses.ffslc.fr/fr/events/ws_public"
@@ -15,6 +16,7 @@ HEADERS = {
 
 CLUB_KEYWORD = "frappa"  # Insensible à la casse
 OUTPUT_FILE = "data.json"
+PARIS_TZ = ZoneInfo("Europe/Paris")
 
 def fetch_json(url):
     try:
@@ -39,8 +41,9 @@ def main():
     print(f"   -> {len(all_events)} compétitions publiées trouvées.")
 
     club_events = []
+    now_paris = datetime.now(PARIS_TZ)
     # On remonte jusqu'à 15 jours en arrière pour garder les courses récentes, et tout le futur
-    cutoff_date = (datetime.now() - timedelta(days=15)).strftime("%Y-%m-%d")
+    cutoff_date = (now_paris - timedelta(days=15)).strftime("%Y-%m-%d")
 
     for ev in all_events:
         start_date = ev.get("date_time_start", "")
@@ -125,8 +128,8 @@ def main():
     club_events.sort(key=lambda x: x["date_debut"])
 
     output = {
-        "maj": datetime.now().strftime("%d/%m/%Y à %H:%M"),
-        "club": "Frappa'Dogs",
+        "maj": datetime.now(PARIS_TZ).strftime("%d/%m/%Y à %H:%M"),
+        "club": "Frappa'Dogs 276",
         "total_courses": len(club_events),
         "total_inscriptions": sum(c["nb_inscrits"] for c in club_events),
         "courses": club_events
