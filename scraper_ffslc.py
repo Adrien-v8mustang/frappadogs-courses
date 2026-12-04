@@ -18,13 +18,26 @@ CLUB_KEYWORD = "frappa"  # Insensible à la casse
 OUTPUT_FILE = "data.json"
 PARIS_TZ = ZoneInfo("Europe/Paris")
 
-def fetch_json(url):
-    try:
-        resp = requests.get(url, headers=HEADERS, timeout=20)
-        if resp.status_code == 200:
-            return resp.json()
-    except Exception as e:
-        print(f"Erreur réseau sur {url} : {e}")
+# Utilisation d'une session HTTP persistante (plus rapide et mieux acceptée par le serveur)
+session = requests.Session()
+session.headers.update(HEADERS)
+
+def fetch_json(url, retries=3):
+    for attempt in range(retries):
+        try:
+            resp = session.get(url, timeout=25)
+            if resp.status_code == 200:
+                return resp.json()
+            elif resp.status_code == 429:
+                wait_time = int(resp.headers.get("Retry-After", 3)) + 1
+                print(f"   [Pause API] Trop de requêtes, attente de {wait_time}s...")
+                time.sleep(wait_time)
+            else:
+                print(f"   [HTTP {resp.status_code}] sur {url}")
+                time.sleep(1)
+        except Exception as e:
+            print(f"   [Erreur réseau] Tentative {attempt+1}/{retries} sur {url} : {e}")
+            time.sleep(2)
     return None
 
 def main():
@@ -42,7 +55,6 @@ def main():
 
     club_events = []
     now_paris = datetime.now(PARIS_TZ)
-    # On remonte jusqu'à 15 jours en arrière pour garder les courses récentes, et tout le futur
     cutoff_date = (now_paris - timedelta(days=15)).strftime("%Y-%m-%d")
 
     for ev in all_events:
@@ -53,8 +65,8 @@ def main():
         event_id = ev.get("id")
         event_name = ev.get("name")
         
-        # Récupération de la fiche de l'événement pour avoir les testId
         fiche = fetch_json(f"{BASE_API}/{event_id}/GetEventFiche/")
+        time.sleep(0.2)
         if not fiche:
             continue
 
@@ -68,12 +80,11 @@ def main():
             test_id = test.get("testId")
             test_name = test.get("testName") or test.get("testTypeName", "Épreuve")
             
-            # Extraction de la distance si disponible
             dates_info = test.get("dates", [])
             distance_km = dates_info[0].get("length_km") if dates_info else None
 
-            # Récupération des inscrits de cette épreuve
             reg_data = fetch_json(f"{BASE_API}/{test_id}/GetEventRegistrationsForTest/")
+            time.sleep(0.2)
             if not reg_data:
                 continue
 
@@ -106,9 +117,6 @@ def main():
                             "vaccins_ok": reg.get("vaccinesValidated", False)
                         })
 
-            # Petite pause courtoise pour ne pas brusquer le serveur de la fédération
-            time.sleep(0.05)
-
         if event_club_entries:
             print(f"   [OK] {start_date} - {event_name} : {len(event_club_entries)} inscription(s) Frappa'Dogs !")
             club_events.append({
@@ -124,7 +132,6 @@ def main():
                 "inscrits": event_club_entries
             })
 
-    # Tri chronologique des courses
     club_events.sort(key=lambda x: x["date_debut"])
 
     output = {
