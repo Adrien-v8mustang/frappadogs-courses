@@ -1,8 +1,8 @@
 {
-  "maj": "04/12/2026 à 23:35",
+  "maj": "05/12/2026 à 09:17",
   "club": "Frappa'Dogs 276",
   "total_courses": 6,
-  "total_inscriptions": 30,
+  "total_inscriptions": 31,
   "courses": [
     {
       "id": 1122,
@@ -44,7 +44,7 @@
       "organisateur": "Les CaniPirates",
       "chien_dor": true,
       "url_ffslc": "https://courses.ffslc.fr/event-fiche/1148",
-      "nb_inscrits": 14,
+      "nb_inscrits": 15,
       "inscrits": [
         {
           "epreuve": "Canicross Court",
@@ -204,7 +204,7 @@
               "race": "Berger Hollandais"
             }
           ],
-          "paiement_ok": false,
+          "paiement_ok": true,
           "licence_ok": true,
           "vaccins_ok": true
         },
@@ -225,6 +225,24 @@
           "paiement_ok": true,
           "licence_ok": true,
           "vaccins_ok": true
+        },
+        {
+          "epreuve": "Canicross Long",
+          "discipline": "Canicross long",
+          "distance_km": 5.5,
+          "prenom": "Florian",
+          "nom": "PLESSIS",
+          "categorie": "CHS",
+          "club": "Frappa'dogs 276",
+          "chiens": [
+            {
+              "nom": "JACOB",
+              "race": "BEAUCERON"
+            }
+          ],
+          "paiement_ok": true,
+          "licence_ok": true,
+          "vaccins_ok": false
         },
         {
           "epreuve": "Canicross Minime",
