@@ -1,8 +1,8 @@
 {
-  "maj": "06/12/2026 à 09:14",
+  "maj": "06/12/2026 à 20:50",
   "club": "Frappa'Dogs 276",
   "total_courses": 6,
-  "total_inscriptions": 31,
+  "total_inscriptions": 34,
   "courses": [
     {
       "id": 1122,
@@ -44,8 +44,26 @@
       "organisateur": "Les CaniPirates",
       "chien_dor": true,
       "url_ffslc": "https://courses.ffslc.fr/event-fiche/1148",
-      "nb_inscrits": 15,
+      "nb_inscrits": 18,
       "inscrits": [
+        {
+          "epreuve": "Canicross benjamin",
+          "discipline": "Canicross Benjamin",
+          "distance_km": 1.5,
+          "prenom": "Elias",
+          "nom": "DIGUÉ",
+          "categorie": "CHB",
+          "club": "Frappa'dogs 276",
+          "chiens": [
+            {
+              "nom": "Oneïda",
+              "race": "Catahoula leopard dog"
+            }
+          ],
+          "paiement_ok": true,
+          "licence_ok": true,
+          "vaccins_ok": true
+        },
         {
           "epreuve": "Canicross Court",
           "discipline": "Canicross court",
@@ -243,6 +261,42 @@
           "paiement_ok": true,
           "licence_ok": true,
           "vaccins_ok": false
+        },
+        {
+          "epreuve": "Canicross Long",
+          "discipline": "Canicross long",
+          "distance_km": 5.5,
+          "prenom": "Hervé",
+          "nom": "DIGUE",
+          "categorie": "CHS",
+          "club": "Frappa'dogs 276",
+          "chiens": [
+            {
+              "nom": "Arkana",
+              "race": "Catahoula leopard dog "
+            }
+          ],
+          "paiement_ok": true,
+          "licence_ok": true,
+          "vaccins_ok": true
+        },
+        {
+          "epreuve": "Canicross Long",
+          "discipline": "Canicross long",
+          "distance_km": 5.5,
+          "prenom": "Allison",
+          "nom": "DIGUÉ",
+          "categorie": "CFS",
+          "club": "Frappa'dogs 276",
+          "chiens": [
+            {
+              "nom": "Nigan",
+              "race": "catahoula leopard dog"
+            }
+          ],
+          "paiement_ok": true,
+          "licence_ok": true,
+          "vaccins_ok": true
         },
         {
           "epreuve": "Canicross Minime",
