@@ -1,5 +1,5 @@
 {
-  "maj": "07/12/2026 à 09:37",
+  "maj": "07/12/2026 à 21:32",
   "club": "Frappa'Dogs 276",
   "total_courses": 6,
   "total_inscriptions": 34,
@@ -260,7 +260,7 @@
           ],
           "paiement_ok": true,
           "licence_ok": true,
-          "vaccins_ok": false
+          "vaccins_ok": true
         },
         {
           "epreuve": "Canicross Long",
