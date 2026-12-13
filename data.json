@@ -1,8 +1,8 @@
 {
-  "maj": "13/12/2026 à 09:59",
+  "maj": "13/12/2026 à 21:19",
   "club": "Frappa'Dogs 276",
   "total_courses": 6,
-  "total_inscriptions": 34,
+  "total_inscriptions": 35,
   "courses": [
     {
       "id": 1122,
@@ -381,8 +381,26 @@
       "organisateur": "Doggy Run and Bike 80",
       "chien_dor": true,
       "url_ffslc": "https://courses.ffslc.fr/event-fiche/1286",
-      "nb_inscrits": 5,
+      "nb_inscrits": 6,
       "inscrits": [
+        {
+          "epreuve": "Canicross  7KM",
+          "discipline": "Canicross",
+          "distance_km": 7.0,
+          "prenom": "Neil",
+          "nom": "KALEFF",
+          "categorie": "CHS",
+          "club": "Frappa'dogs 276",
+          "chiens": [
+            {
+              "nom": "Balta ",
+              "race": "husky"
+            }
+          ],
+          "paiement_ok": false,
+          "licence_ok": true,
+          "vaccins_ok": true
+        },
         {
           "epreuve": "Canitrail 12KM",
           "discipline": "Canitrail",
