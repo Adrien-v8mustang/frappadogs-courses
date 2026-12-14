@@ -1,40 +1,9 @@
 {
-  "maj": "13/12/2026 à 21:19",
+  "maj": "14/12/2026 à 10:33",
   "club": "Frappa'Dogs 276",
-  "total_courses": 6,
-  "total_inscriptions": 35,
+  "total_courses": 5,
+  "total_inscriptions": 34,
   "courses": [
-    {
-      "id": 1122,
-      "nom": "Championnat Régional 5 des Terres de St Hilaire 2026",
-      "date_debut": "2026-12-13",
-      "date_fin": "2026-12-13",
-      "departement": "83",
-      "organisateur": "dogs and furious provence",
-      "chien_dor": true,
-      "url_ffslc": "https://courses.ffslc.fr/event-fiche/1122",
-      "nb_inscrits": 1,
-      "inscrits": [
-        {
-          "epreuve": "Canicross",
-          "discipline": "Canicross",
-          "distance_km": 5.5,
-          "prenom": "Chloe",
-          "nom": "BESSE",
-          "categorie": "CFS",
-          "club": "Frappa'dogs 276",
-          "chiens": [
-            {
-              "nom": "Usko",
-              "race": "Berger Hollandais "
-            }
-          ],
-          "paiement_ok": true,
-          "licence_ok": true,
-          "vaccins_ok": true
-        }
-      ]
-    },
     {
       "id": 1148,
       "nom": "Canicross de Cergy - L'île aux trésors",
