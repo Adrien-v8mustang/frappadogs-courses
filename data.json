@@ -1,8 +1,8 @@
 {
-  "maj": "18/12/2026 à 20:39",
+  "maj": "19/12/2026 à 08:44",
   "club": "Frappa'Dogs 276",
   "total_courses": 5,
-  "total_inscriptions": 34,
+  "total_inscriptions": 38,
   "courses": [
     {
       "id": 1148,
@@ -13,7 +13,7 @@
       "organisateur": "Les CaniPirates",
       "chien_dor": true,
       "url_ffslc": "https://courses.ffslc.fr/event-fiche/1148",
-      "nb_inscrits": 18,
+      "nb_inscrits": 21,
       "inscrits": [
         {
           "epreuve": "Canicross benjamin",
@@ -81,6 +81,24 @@
             {
               "nom": "Balta ",
               "race": "husky"
+            }
+          ],
+          "paiement_ok": true,
+          "licence_ok": true,
+          "vaccins_ok": true
+        },
+        {
+          "epreuve": "Canicross Court",
+          "discipline": "Canicross court",
+          "distance_km": 3.5,
+          "prenom": "margot",
+          "nom": "DELAUNAY",
+          "categorie": "CFS",
+          "club": "Frappa'dogs 276",
+          "chiens": [
+            {
+              "nom": "Aloha",
+              "race": "Munsterlander"
             }
           ],
           "paiement_ok": true,
@@ -268,6 +286,42 @@
           "vaccins_ok": true
         },
         {
+          "epreuve": "Canicross Long",
+          "discipline": "Canicross long",
+          "distance_km": 5.5,
+          "prenom": "Sylvain",
+          "nom": "DUBUC",
+          "categorie": "CHV2",
+          "club": "Frappa'dogs 276",
+          "chiens": [
+            {
+              "nom": "Swann",
+              "race": "Braque de Weimar"
+            }
+          ],
+          "paiement_ok": true,
+          "licence_ok": true,
+          "vaccins_ok": true
+        },
+        {
+          "epreuve": "Canicross Long",
+          "discipline": "Canicross long",
+          "distance_km": 5.5,
+          "prenom": "Sabine",
+          "nom": "COUSIN",
+          "categorie": "CFV2",
+          "club": "Frappa'dogs 276",
+          "chiens": [
+            {
+              "nom": "BAX",
+              "race": "Husky x Malamute"
+            }
+          ],
+          "paiement_ok": true,
+          "licence_ok": true,
+          "vaccins_ok": true
+        },
+        {
           "epreuve": "Canicross Minime",
           "discipline": "Canicross Minime",
           "distance_km": 2.3,
@@ -350,7 +404,7 @@
       "organisateur": "Doggy Run and Bike 80",
       "chien_dor": true,
       "url_ffslc": "https://courses.ffslc.fr/event-fiche/1286",
-      "nb_inscrits": 6,
+      "nb_inscrits": 7,
       "inscrits": [
         {
           "epreuve": "Canicross  7KM",
@@ -364,6 +418,24 @@
             {
               "nom": "Balta ",
               "race": "husky"
+            }
+          ],
+          "paiement_ok": false,
+          "licence_ok": true,
+          "vaccins_ok": true
+        },
+        {
+          "epreuve": "Canicross  7KM",
+          "discipline": "Canicross",
+          "distance_km": 7.0,
+          "prenom": "Sylvain",
+          "nom": "DUBUC",
+          "categorie": "CHV2",
+          "club": "Frappa'dogs 276",
+          "chiens": [
+            {
+              "nom": "Swann",
+              "race": "Braque de Weimar"
             }
           ],
           "paiement_ok": false,
