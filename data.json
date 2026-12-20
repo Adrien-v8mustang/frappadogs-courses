@@ -1,8 +1,8 @@
 {
-  "maj": "20/12/2026 à 08:46",
+  "maj": "20/12/2026 à 20:37",
   "club": "Frappa'Dogs 276",
   "total_courses": 6,
-  "total_inscriptions": 39,
+  "total_inscriptions": 45,
   "courses": [
     {
       "id": 1148,
@@ -543,8 +543,98 @@
       "organisateur": "doggy on the rocks",
       "chien_dor": true,
       "url_ffslc": "https://courses.ffslc.fr/event-fiche/1127",
-      "nb_inscrits": 1,
+      "nb_inscrits": 7,
       "inscrits": [
+        {
+          "epreuve": "Challenge Cani Trophy Canicross",
+          "discipline": "Canicross",
+          "distance_km": 5.1,
+          "prenom": "Francki",
+          "nom": "PÉRUS",
+          "categorie": "CHV2",
+          "club": "Frappa'dogs 276",
+          "chiens": [
+            {
+              "nom": "Taho",
+              "race": "Berger Australien"
+            }
+          ],
+          "paiement_ok": true,
+          "licence_ok": true,
+          "vaccins_ok": true
+        },
+        {
+          "epreuve": "Challenge Cani Trophy Canicross",
+          "discipline": "Canicross",
+          "distance_km": 5.1,
+          "prenom": "Hugo",
+          "nom": "PERUS",
+          "categorie": "CHS",
+          "club": "Frappa'dogs 276",
+          "chiens": [
+            {
+              "nom": "Vaïka",
+              "race": "Husky "
+            }
+          ],
+          "paiement_ok": true,
+          "licence_ok": true,
+          "vaccins_ok": true
+        },
+        {
+          "epreuve": "Challenge Cani Trophy Canicross",
+          "discipline": "Canicross",
+          "distance_km": 5.1,
+          "prenom": "Hélène",
+          "nom": "LESUEUR",
+          "categorie": "CFS",
+          "club": "Frappa'dogs 276",
+          "chiens": [
+            {
+              "nom": "Koda",
+              "race": "Berger Hollandais"
+            }
+          ],
+          "paiement_ok": false,
+          "licence_ok": true,
+          "vaccins_ok": true
+        },
+        {
+          "epreuve": "Epreuve n°4 - Dimanche",
+          "discipline": "CaniVTT",
+          "distance_km": 5.1,
+          "prenom": "Cassandra",
+          "nom": "LECLERC",
+          "categorie": "VFS",
+          "club": "Frappa'dogs 276",
+          "chiens": [
+            {
+              "nom": "Uno",
+              "race": "Border collie"
+            }
+          ],
+          "paiement_ok": false,
+          "licence_ok": true,
+          "vaccins_ok": true
+        },
+        {
+          "epreuve": "Epreuve n°4 - Dimanche",
+          "discipline": "CaniVTT",
+          "distance_km": 5.1,
+          "prenom": "Justine",
+          "nom": "POINTIER",
+          "categorie": "VFS",
+          "club": "Frappa'dogs 276",
+          "chiens": [
+            {
+              "nom": "Luna",
+              "race": "X Berger belge malinois"
+            }
+          ],
+          "paiement_ok": true,
+          "licence_ok": true,
+          "vaccins_ok": true
+        },
         {
           "epreuve": "Epreuve n°7 - Canimarche chronométrée - Dimanche",
           "discipline": "Canicross long",
@@ -557,6 +647,24 @@
             {
               "nom": "Dobby (anciennement Coquin)",
               "race": "Croisé "
+            }
+          ],
+          "paiement_ok": false,
+          "licence_ok": true,
+          "vaccins_ok": true
+        },
+        {
+          "epreuve": "Epreuve n°12 - Dimanche",
+          "discipline": "Canicross court",
+          "distance_km": 3.0,
+          "prenom": "Cassandra",
+          "nom": "LECLERC",
+          "categorie": "CFS",
+          "club": "Frappa'dogs 276",
+          "chiens": [
+            {
+              "nom": "Tauriel",
+              "race": "Borsky"
             }
           ],
           "paiement_ok": false,
