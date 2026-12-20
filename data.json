@@ -1,8 +1,8 @@
 {
-  "maj": "19/12/2026 à 20:33",
+  "maj": "20/12/2026 à 08:46",
   "club": "Frappa'Dogs 276",
-  "total_courses": 5,
-  "total_inscriptions": 38,
+  "total_courses": 6,
+  "total_inscriptions": 39,
   "courses": [
     {
       "id": 1148,
@@ -529,6 +529,37 @@
             }
           ],
           "paiement_ok": true,
+          "licence_ok": true,
+          "vaccins_ok": true
+        }
+      ]
+    },
+    {
+      "id": 1127,
+      "nom": "CANI TROPHY VILLIERS 2027 (ex Fontainebleau)",
+      "date_debut": "2027-01-30",
+      "date_fin": "2027-01-31",
+      "departement": "77",
+      "organisateur": "doggy on the rocks",
+      "chien_dor": true,
+      "url_ffslc": "https://courses.ffslc.fr/event-fiche/1127",
+      "nb_inscrits": 1,
+      "inscrits": [
+        {
+          "epreuve": "Epreuve n°7 - Canimarche chronométrée - Dimanche",
+          "discipline": "Canicross long",
+          "distance_km": 5.1,
+          "prenom": "Cassandra",
+          "nom": "LECLERC",
+          "categorie": "CFS",
+          "club": "Frappa'dogs 276",
+          "chiens": [
+            {
+              "nom": "Dobby (anciennement Coquin)",
+              "race": "Croisé "
+            }
+          ],
+          "paiement_ok": false,
           "licence_ok": true,
           "vaccins_ok": true
         }
