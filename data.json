@@ -1,8 +1,8 @@
 {
-  "maj": "24/12/2026 à 20:40",
+  "maj": "25/12/2026 à 09:02",
   "club": "Frappa'Dogs 276",
   "total_courses": 6,
-  "total_inscriptions": 45,
+  "total_inscriptions": 47,
   "courses": [
     {
       "id": 1148,
@@ -543,7 +543,7 @@
       "organisateur": "doggy on the rocks",
       "chien_dor": true,
       "url_ffslc": "https://courses.ffslc.fr/event-fiche/1127",
-      "nb_inscrits": 7,
+      "nb_inscrits": 9,
       "inscrits": [
         {
           "epreuve": "Challenge Cani Trophy Canicross",
@@ -636,6 +636,24 @@
           "vaccins_ok": true
         },
         {
+          "epreuve": " Epreuve n°6 - Dimanche",
+          "discipline": "Canicross long",
+          "distance_km": 5.1,
+          "prenom": "Justine",
+          "nom": "PLESSIS",
+          "categorie": "CFS",
+          "club": "Frappa'dogs 276",
+          "chiens": [
+            {
+              "nom": "JACOB",
+              "race": "BEAUCERON"
+            }
+          ],
+          "paiement_ok": true,
+          "licence_ok": true,
+          "vaccins_ok": true
+        },
+        {
           "epreuve": "Epreuve n°7 - Canimarche chronométrée - Dimanche",
           "discipline": "Canicross long",
           "distance_km": 5.1,
@@ -668,6 +686,24 @@
             }
           ],
           "paiement_ok": false,
+          "licence_ok": true,
+          "vaccins_ok": true
+        },
+        {
+          "epreuve": "Epreuve n°12 - Dimanche",
+          "discipline": "Canicross court",
+          "distance_km": 3.0,
+          "prenom": "Florian",
+          "nom": "PLESSIS",
+          "categorie": "CHS",
+          "club": "Frappa'dogs 276",
+          "chiens": [
+            {
+              "nom": "JACOB",
+              "race": "BEAUCERON"
+            }
+          ],
+          "paiement_ok": true,
           "licence_ok": true,
           "vaccins_ok": true
         }
