@@ -1,5 +1,5 @@
 {
-  "maj": "28/12/2026 à 20:44",
+  "maj": "29/12/2026 à 09:06",
   "club": "Frappa'Dogs 276",
   "total_courses": 6,
   "total_inscriptions": 46,
@@ -577,7 +577,7 @@
               "race": "Berger Hollandais"
             }
           ],
-          "paiement_ok": false,
+          "paiement_ok": true,
           "licence_ok": true,
           "vaccins_ok": true
         },
