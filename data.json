@@ -1,5 +1,5 @@
 {
-  "maj": "30/12/2026 à 20:46",
+  "maj": "31/12/2026 à 09:05",
   "club": "Frappa'Dogs 276",
   "total_courses": 6,
   "total_inscriptions": 46,
@@ -749,7 +749,7 @@
           ],
           "paiement_ok": true,
           "licence_ok": true,
-          "vaccins_ok": false
+          "vaccins_ok": true
         }
       ]
     },
